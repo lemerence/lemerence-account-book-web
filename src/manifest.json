@@ -1,0 +1,25 @@
+{
+  "name": "小鲨记账",
+  "appid": "wx13abad449ec8d4de",
+  "description": "支持语音识别的微信小程序记账应用",
+  "versionName": "0.0.1",
+  "versionCode": "1",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.record": {
+        "desc": "用于语音记账，识别收入、支出、日期和项目"
+      }
+    }
+  },
+  "h5": {
+    "router": {
+      "mode": "hash"
+    }
+  }
+}
